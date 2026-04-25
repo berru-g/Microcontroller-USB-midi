@@ -46,4 +46,9 @@
 
 <h2 align="center"> 2020 v-1.0.1</h2>
 
+# La V2
+
+<img width="1169" height="827" alt="Schematic_Shield-xiao_2026-04-25" src="https://github.com/user-attachments/assets/eda51eaf-3ad4-4783-9b5e-ec4cc771c1e9" />
+
+
 [Make and play](https://www.gnu.org/licenses/gpl-3.0.en.html)  is Free, for used and/or modify it under the terms of the [GNU General Public License](https://www.gnu.org/licenses/gpl.html) .
